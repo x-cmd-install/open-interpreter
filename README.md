@@ -14,11 +14,11 @@ x install open-interpreter
 
 ## Code insight
 
-Total: **2,115,934** lines of code across **6336** files in the top 5 languages.
+Total: **2,116,152** lines of code across **6336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,757,668 | 15,458 | 133,564 | 4820 |
+| Rust | 1,757,886 | 15,461 | 133,572 | 4820 |
 | Json | 274,739 | 0 | 0 | 376 |
 | Python | 50,921 | 353 | 7,637 | 177 |
 | Toml | 6,144 | 282 | 775 | 177 |
@@ -38,22 +38,22 @@ Total: **2,115,934** lines of code across **6336** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 68,994 · **Forks**: 5,953 · **Open issues**: 1,131 · **Contributors**: 628
+- **Stars**: 68,997 · **Forks**: 5,959 · **Open issues**: 1,132 · **Contributors**: 628
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 500 · **Open PRs**: 8 · **Closed issues**: 1107 · **Open issues**: 24 · **Commits**: 10839
+- **Releases**: 80 · **Merged PRs**: 502 · **Open PRs**: 7 · **Closed issues**: 1107 · **Open issues**: 25 · **Commits**: 10846
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 32 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 32 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 32 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 32 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -234,4 +234,4 @@ Install metadata for open-interpreter lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:11:55Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:15:25Z._
