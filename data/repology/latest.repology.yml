@@ -1,7 +1,7 @@
 - repo: chocolatey
   binname: open-interpreter
   visiblename: Open Interpreter
-  version: 0.0.61
+  version: 0.0.65
   origversion: null
   status: outdated
   summary: A coding agent for open models like Kimi K3
@@ -60,6 +60,18 @@
     - raphael@megzari.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: open-interpreter
+  visiblename: open-interpreter
+  version: 0.0.40
+  origversion: null
+  status: outdated
+  summary: The open-source terminal agent built for low-cost models
+  maintainers:
+    - twohexed@gmail.com
+    - raphael@megzari.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: open-interpreter
   visiblename: open-interpreter
