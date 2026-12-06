@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9033,
       "digest": "sha256:5f29a13808fd289ae11b88fc4685f351c8144c78a5d28309425387c65145acf8",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T01:15:43Z",
       "updated_at": "2026-12-04T01:15:43Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/bwrap-aarch64-unknown-linux-musl.sigstore"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 254929,
       "digest": "sha256:66015bdbf43f505829e2627887d0a6cc1cdeda60173427de030af29256c03055",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-04T01:15:42Z",
       "updated_at": "2026-12-04T01:15:42Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/bwrap-aarch64-unknown-linux-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 231254,
       "digest": "sha256:d7ca0fa6473118c8139a94fabf8430b97a959212e7caa9f1fa8081350c22f214",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-04T01:15:41Z",
       "updated_at": "2026-12-04T01:15:42Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/bwrap-aarch64-unknown-linux-musl.zst"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9021,
       "digest": "sha256:aa3df55b7b495ed4b25cc5d0fdd2cd8aa9dbe6a6344eeed91b2db09ca3a0531c",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T01:09:44Z",
       "updated_at": "2026-12-04T01:09:45Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/bwrap-x86_64-unknown-linux-musl.sigstore"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 261609,
       "digest": "sha256:2b248dbe318a05ace29a6e81c70393766b5c7fb196070aca7c2e2499ef6219c0",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-04T01:09:43Z",
       "updated_at": "2026-12-04T01:09:44Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/bwrap-x86_64-unknown-linux-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 237731,
       "digest": "sha256:88098dc7b132f3a9a99e6be101e46074c74c8c806dc02429c28c1a88dcca2693",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T01:09:42Z",
       "updated_at": "2026-12-04T01:09:43Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/bwrap-x86_64-unknown-linux-musl.zst"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 70669067,
       "digest": "sha256:e3e3335c1afd581f288e4220e0021ad9d351f54f36d09fecb2636b11bdc443e3",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:19:15Z",
       "updated_at": "2026-12-04T01:19:18Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-aarch64-apple-darwin.zst"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 286664192,
       "digest": "sha256:0821d6e0b14184725cc0d313478408b35e50559e1ca9129ceef930b67971cf2f",
-      "download_count": 20,
+      "download_count": 30,
       "created_at": "2026-12-04T01:17:48Z",
       "updated_at": "2026-12-04T01:18:04Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-aarch64-pc-windows-msvc.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 150213599,
       "digest": "sha256:7fb1fdd2fd41115b1c907f98c503f96bfc42b1941dcd9de78c7dab756bec529a",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-04T01:17:33Z",
       "updated_at": "2026-12-04T01:17:42Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-aarch64-pc-windows-msvc.exe.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 104219653,
       "digest": "sha256:250ca881c766ec24487f242be04b560b0f3d767328ef8e9e97447ea3b88b1fa3",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-04T01:15:35Z",
       "updated_at": "2026-12-04T01:15:40Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-aarch64-unknown-linux-musl.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 218627584,
       "digest": "sha256:3c4eb527bc0ff343a644759eb1029cb9cb2496f9723ac1db500fbcd0abeed93e",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-04T01:17:22Z",
       "updated_at": "2026-12-04T01:17:29Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-app-server-aarch64-pc-windows-msvc.exe"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 78673047,
       "digest": "sha256:1bc6c2e346a7fa03593fc18782ca0d2df2c8652317b8c41d8a841c3b1847b099",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-04T01:17:18Z",
       "updated_at": "2026-12-04T01:17:21Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-app-server-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 76606760,
       "digest": "sha256:e5dcd9c4ef9cbe4e29377ae748487c55ec9ff13b2d92c6dbb8963fdc1088b68b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:17:13Z",
       "updated_at": "2026-12-04T01:17:17Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-app-server-aarch64-pc-windows-msvc.exe.zip"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 259350528,
       "digest": "sha256:d48fca96f192d0957231b7fd2c4219f2bb09b2dbb24437d7826e499f8097ab88",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-04T01:11:55Z",
       "updated_at": "2026-12-04T01:12:04Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-app-server-x86_64-pc-windows-msvc.exe"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 141041986,
       "digest": "sha256:45098f5db57cc6d719f760269fc2f0f0bfccc31441cece0034b306045280c018",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:15:21Z",
       "updated_at": "2026-12-04T01:15:27Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-package-aarch64-unknown-linux-musl.tar.gz"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 9021,
       "digest": "sha256:8239992469d8546d0f0cd713c508ddd0edea83b8319f380fef39d7b591cd6077",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:15:20Z",
       "updated_at": "2026-12-04T01:15:20Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-package-aarch64-unknown-linux-musl.tar.gz.sigstore"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 150447455,
       "digest": "sha256:5fb88a86eff8b47f390d588c66027a62556529335856c0e9c5ca3351d596b84f",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:09:32Z",
       "updated_at": "2026-12-04T01:09:37Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-package-x86_64-unknown-linux-musl.tar.gz"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 9021,
       "digest": "sha256:8c2ea86b39f8ba694d3d42d9cd164043cb4e3503e8b03a764725cde71aabcaba",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-04T01:09:31Z",
       "updated_at": "2026-12-04T01:09:31Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-package-x86_64-unknown-linux-musl.tar.gz.sigstore"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 2121,
       "digest": "sha256:bd36803fdd1c42b02b0dae3b5b91522ccca14d9aee056386b45aecbf2fe2a13e",
-      "download_count": 616,
+      "download_count": 1185,
       "created_at": "2026-12-04T01:08:20Z",
       "updated_at": "2026-12-04T01:08:20Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-package_SHA256SUMS"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 2349488,
       "digest": "sha256:c9b2fea407e93e8392eda2e603bd3cfe4cdec050119b73790ea19dd529352b7b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:16:32Z",
       "updated_at": "2026-12-04T01:16:33Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-responses-api-proxy-aarch64-pc-windows-msvc.exe.zip"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 15536128,
       "digest": "sha256:2e649f994ba5ad2a9feea5e1f2da1bf66486c6168a7350e81fb17e33a13fc55f",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:11:01Z",
       "updated_at": "2026-12-04T01:11:02Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe"
@@ -4855,7 +4855,7 @@
       "state": "uploaded",
       "size": 185519159,
       "digest": "sha256:2c399a47f02cd24f33bf6e07f2064044b7e0fe943620848886e69205e2cc531f",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-04T01:13:19Z",
       "updated_at": "2026-12-04T01:13:25Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-x86_64-apple-darwin.dmg"
@@ -4963,7 +4963,7 @@
       "state": "uploaded",
       "size": 339822080,
       "digest": "sha256:93ce37eaa5e91af1c355a33b18f8acb4f595ab813b7b5f87fc0dd5cfeb553593",
-      "download_count": 7,
+      "download_count": 77,
       "created_at": "2026-12-04T01:10:45Z",
       "updated_at": "2026-12-04T01:10:58Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-x86_64-pc-windows-msvc.exe"
@@ -5143,7 +5143,7 @@
       "state": "uploaded",
       "size": 111825977,
       "digest": "sha256:45cfadd00e78e93b1daf87fc222b74a31fb18221ab0ca3b34dac0feee5db632c",
-      "download_count": 5,
+      "download_count": 81,
       "created_at": "2026-12-04T01:09:17Z",
       "updated_at": "2026-12-04T01:09:22Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/codex-x86_64-unknown-linux-musl.tar.gz"
@@ -5251,7 +5251,7 @@
       "state": "uploaded",
       "size": 44432,
       "digest": "sha256:121a14add92ff5a08051b43bf907a75cbc7f7c2d71ba7ba6b5535dc017b1c2ad",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-04T01:08:18Z",
       "updated_at": "2026-12-04T01:08:18Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/install.ps1"
@@ -5287,7 +5287,7 @@
       "state": "uploaded",
       "size": 33425,
       "digest": "sha256:d62b0b43dd15ec7676a6bfce4057aca8a86f038a93139c362b64fbe30f6b9f36",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T01:08:17Z",
       "updated_at": "2026-12-04T01:08:17Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/install.sh"
@@ -5323,7 +5323,7 @@
       "state": "uploaded",
       "size": 222416887,
       "digest": "sha256:e1ceb6f579753a4c1371140fe4d0e1d37895c153042a6230f196a58cc44b8d34",
-      "download_count": 118,
+      "download_count": 247,
       "created_at": "2026-12-04T01:18:52Z",
       "updated_at": "2026-12-04T01:19:00Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-aarch64-apple-darwin.tar.gz"
@@ -5467,7 +5467,7 @@
       "state": "uploaded",
       "size": 235572038,
       "digest": "sha256:42fc27ee3a8b43dc857627199a692e97a330957c9442834276d534ea8fbeb2ee",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-04T01:15:03Z",
       "updated_at": "2026-12-04T01:15:11Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-aarch64-unknown-linux-musl.tar.gz"
@@ -5503,7 +5503,7 @@
       "state": "uploaded",
       "size": 171227085,
       "digest": "sha256:d183567f31c2d26b98c03e6557d2b04c4dd3b4828d9128ce48fa21e0ce2a3abc",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-04T01:14:55Z",
       "updated_at": "2026-12-04T01:15:02Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-aarch64-unknown-linux-musl.tar.zst"
@@ -5539,7 +5539,7 @@
       "state": "uploaded",
       "size": 237253958,
       "digest": "sha256:fb1ae982b8bb1d821a7be2c4569388bd15bfdf785394b072e049a08036ea53d0",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-12-04T01:12:58Z",
       "updated_at": "2026-12-04T01:13:08Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-x86_64-apple-darwin.tar.gz"
@@ -5611,7 +5611,7 @@
       "state": "uploaded",
       "size": 262145353,
       "digest": "sha256:7b9c5d75f74f743b824822c695545ba6bad99ccf0daf128bf057209dbafb36ac",
-      "download_count": 387,
+      "download_count": 675,
       "created_at": "2026-12-04T01:10:15Z",
       "updated_at": "2026-12-04T01:10:25Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz"
@@ -5647,7 +5647,7 @@
       "state": "uploaded",
       "size": 194472030,
       "digest": "sha256:125a640fbc80767b929833a4a1ba87f32539911d001aaf8f77419e8917c3c7c9",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-04T01:10:07Z",
       "updated_at": "2026-12-04T01:10:14Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-x86_64-pc-windows-msvc.tar.zst"
@@ -5683,7 +5683,7 @@
       "state": "uploaded",
       "size": 252349348,
       "digest": "sha256:4bd5a6d01c8ac819e1d71ed74d14da95c673afa194ccbdaa5ac659fd63f45ee3",
-      "download_count": 167,
+      "download_count": 310,
       "created_at": "2026-12-04T01:09:04Z",
       "updated_at": "2026-12-04T01:09:13Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-x86_64-unknown-linux-musl.tar.gz"
@@ -5719,7 +5719,7 @@
       "state": "uploaded",
       "size": 181692588,
       "digest": "sha256:7d0bca1f614ccadffa7c8a996a7e4cc776b6bd31899cee0d75aa7b7362ad0cef",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-04T01:08:55Z",
       "updated_at": "2026-12-04T01:09:03Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package-x86_64-unknown-linux-musl.tar.zst"
@@ -5755,7 +5755,7 @@
       "state": "uploaded",
       "size": 500,
       "digest": "sha256:b46e979ff21dc01239358e7a0f7fdc35c622de05158d4668c72b750c542f3ca5",
-      "download_count": 27,
+      "download_count": 53,
       "created_at": "2026-12-04T01:08:17Z",
       "updated_at": "2026-12-04T01:08:17Z",
       "browser_download_url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.70/open-interpreter-package_SHA256SUMS"
