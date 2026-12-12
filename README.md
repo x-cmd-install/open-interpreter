@@ -14,15 +14,15 @@ x install open-interpreter
 
 ## Code insight
 
-Total: **2,681,153** lines of code across **8074** files in the top 5 languages.
+Total: **2,735,968** lines of code across **8203** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,371,096 | 25,688 | 156,267 | 6465 |
-| Json | 224,710 | 0 | 0 | 382 |
-| Python | 52,675 | 424 | 7,708 | 181 |
-| Toml | 7,217 | 351 | 887 | 202 |
-| TypeScript | 6,341 | 4,556 | 2,094 | 844 |
+| Rust | 2,419,582 | 26,825 | 158,443 | 6561 |
+| Json | 230,016 | 0 | 0 | 385 |
+| Python | 53,204 | 428 | 7,785 | 185 |
+| Toml | 7,278 | 351 | 892 | 203 |
+| TypeScript | 6,511 | 4,684 | 2,149 | 869 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,681,153** lines of code across **8074** files in the top 5 languages.
 ## Release
 
 - **Latest**: `rust-v0.0.71` (2026-12-07)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-12
 - **Assets in release**: 165
 
 ## Popularity
 
-- **Stars**: 69,060 · **Forks**: 5,949 · **Open issues**: 1,137 · **Contributors**: 699
+- **Stars**: 69,060 · **Forks**: 5,953 · **Open issues**: 1,137 · **Contributors**: 704
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 526 · **Open PRs**: 10 · **Closed issues**: 1107 · **Open issues**: 30 · **Commits**: 15506
+- **Releases**: 82 · **Merged PRs**: 528 · **Open PRs**: 10 · **Closed issues**: 1107 · **Open issues**: 30 · **Commits**: 15725
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 34 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 34 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 34 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -234,4 +234,4 @@ Install metadata for open-interpreter lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:57:29Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:46:52Z._
