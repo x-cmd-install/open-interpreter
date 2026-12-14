@@ -14,15 +14,15 @@ x install open-interpreter
 
 ## Code insight
 
-Total: **2,736,612** lines of code across **8203** files in the top 5 languages.
+Total: **2,744,588** lines of code across **8219** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,420,224 | 26,833 | 158,474 | 6561 |
-| Json | 230,016 | 0 | 0 | 385 |
-| Python | 53,204 | 428 | 7,785 | 185 |
-| Toml | 7,280 | 351 | 892 | 203 |
-| TypeScript | 6,511 | 4,684 | 2,149 | 869 |
+| Rust | 2,426,346 | 26,964 | 158,727 | 6570 |
+| Json | 230,342 | 0 | 0 | 385 |
+| Python | 54,488 | 441 | 7,895 | 189 |
+| Toml | 7,286 | 351 | 894 | 203 |
+| TypeScript | 6,520 | 4,690 | 2,155 | 872 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,736,612** lines of code across **8203** files in the top 5 languages.
 ## Release
 
 - **Latest**: `rust-v0.0.71` (2026-12-07)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 165
 
 ## Popularity
 
-- **Stars**: 69,066 · **Forks**: 5,951 · **Open issues**: 1,137 · **Contributors**: 704
+- **Stars**: 69,070 · **Forks**: 5,949 · **Open issues**: 1,137 · **Contributors**: 704
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 531 · **Open PRs**: 11 · **Closed issues**: 1107 · **Open issues**: 30 · **Commits**: 15737
+- **Releases**: 82 · **Merged PRs**: 538 · **Open PRs**: 5 · **Closed issues**: 1107 · **Open issues**: 30 · **Commits**: 15793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 34 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 34 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 34 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -225,14 +225,6 @@ Total: **2,736,612** lines of code across **8203** files in the top 5 languages.
 | [openai_codex_cli_bin-0.0.71-py3-none-win_amd64.whl](https://github.com/KillianLucas/open-interpreter/releases/download/rust-v0.0.71/openai_codex_cli_bin-0.0.71-py3-none-win_amd64.whl) | 143.4 MiB | `other` |
 | [openai_codex_cli_bin-0.0.71-py3-none-win_arm64.whl](https://github.com/KillianLucas/open-interpreter/releases/download/rust-v0.0.71/openai_codex_cli_bin-0.0.71-py3-none-win_arm64.whl) | 132.5 MiB | `other` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/open-interpreter). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.0.40` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for open-interpreter lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `open-interpreter` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -242,4 +234,4 @@ Install metadata for open-interpreter lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:13:14Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:42:57Z._
