@@ -38,22 +38,22 @@ Total: **2,744,588** lines of code across **8219** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 69,070 · **Forks**: 5,949 · **Open issues**: 1,137 · **Contributors**: 704
+- **Stars**: 69,077 · **Forks**: 5,950 · **Open issues**: 1,138 · **Contributors**: 703
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 538 · **Open PRs**: 5 · **Closed issues**: 1107 · **Open issues**: 30 · **Commits**: 15793
+- **Releases**: 82 · **Merged PRs**: 538 · **Open PRs**: 5 · **Closed issues**: 1107 · **Open issues**: 31 · **Commits**: 15793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 34 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 34 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 34 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -234,4 +234,4 @@ Install metadata for open-interpreter lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:42:57Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:31:14Z._
