@@ -38,22 +38,22 @@ x install open-interpreter
 
 ## 流行度
 
-- **Star**: 69,123 · **Fork**: 5,954 · **开放 issue**: 1,142 · **贡献者**: 702
+- **Star**: 69,126 · **Fork**: 5,956 · **开放 issue**: 1,143 · **贡献者**: 702
 
 ## 累计统计
 
-- **发布数**: 82 · **已合并 PR**: 538 · **开放 PR**: 4 · **已关闭 issue**: 1107 · **开放 issue**: 35 · **提交数**: 15793
+- **发布数**: 82 · **已合并 PR**: 538 · **开放 PR**: 8 · **已关闭 issue**: 1107 · **开放 issue**: 36 · **提交数**: 15793
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 32 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 34 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 34 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -225,6 +225,14 @@ x install open-interpreter
 | [openai_codex_cli_bin-0.0.71-py3-none-win_amd64.whl](https://github.com/KillianLucas/open-interpreter/releases/download/rust-v0.0.71/openai_codex_cli_bin-0.0.71-py3-none-win_amd64.whl) | 143.4 MiB | `other` |
 | [openai_codex_cli_bin-0.0.71-py3-none-win_arm64.whl](https://github.com/KillianLucas/open-interpreter/releases/download/rust-v0.0.71/openai_codex_cli_bin-0.0.71-py3-none-win_arm64.whl) | 132.5 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/open-interpreter) 上共有 **9** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.0.40` | ⚠️ outdated |
+
 ## 改进这些数据
 
 open-interpreter 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `open-interpreter` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -234,4 +242,4 @@ open-interpreter 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:36:46Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:26:39Z._
