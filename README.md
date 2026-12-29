@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-A coding agent for open models like Kimi K3.1 and GLM 5.3
+Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 
 [![x-cmd/install — open-interpreter Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/open-interpreter.svg)](https://x-cmd.com/install/open-interpreter)
 
@@ -27,7 +27,7 @@ Total: **2,744,588** lines of code across **8219** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/KillianLucas/open-interpreter>
-- **Homepage**: <http://openinterpreter.com/>
+- **Homepage**: <https://www.openinterpreter.com/>
 - **License**: Apache-2.0
 
 ## Release
@@ -38,22 +38,22 @@ Total: **2,744,588** lines of code across **8219** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 69,133 · **Forks**: 5,958 · **Open issues**: 1,148 · **Contributors**: 698
+- **Stars**: 69,148 · **Forks**: 5,959 · **Open issues**: 1,149 · **Contributors**: 698
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 538 · **Open PRs**: 9 · **Closed issues**: 1107 · **Open issues**: 41 · **Commits**: 15793
+- **Releases**: 82 · **Merged PRs**: 538 · **Open PRs**: 12 · **Closed issues**: 1107 · **Open issues**: 42 · **Commits**: 15793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 32 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 34 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 34 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -234,4 +234,4 @@ Install metadata for open-interpreter lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:27:30Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:22Z._
